@@ -88,11 +88,11 @@
     "url": "onyx.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "onyx-stewarts-org-uk-smtp",
-    "status": "up",
-    "uptime": "99.75%",
-    "uptimeDay": "58.30%",
-    "uptimeWeek": "89.21%",
-    "uptimeMonth": "93.28%",
+    "status": "down",
+    "uptime": "99.74%",
+    "uptimeDay": "58.00%",
+    "uptimeWeek": "89.17%",
+    "uptimeMonth": "93.27%",
     "uptimeYear": "99.40%",
     "time": 106,
     "timeDay": 116,
@@ -107,7 +107,7 @@
       "2026-11-18": 225,
       "2026-11-29": 487,
       "2026-12-04": 374,
-      "2026-12-05": 226
+      "2026-12-05": 230
     }
   },
   {
@@ -188,11 +188,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jet-stewarts-org-uk-ssh",
     "status": "down",
-    "uptime": "97.14%",
+    "uptime": "97.13%",
     "uptimeDay": "43.27%",
     "uptimeWeek": "6.18%",
     "uptimeMonth": "2.80%",
-    "uptimeYear": "89.87%",
+    "uptimeYear": "89.84%",
     "time": 49,
     "timeDay": 55,
     "timeWeek": 55,
@@ -237,7 +237,7 @@
       "2026-10-30": 1440,
       "2026-10-29": 1440,
       "2026-10-28": 267,
-      "2026-12-05": 93
+      "2026-12-05": 219
     }
   }
 ]
