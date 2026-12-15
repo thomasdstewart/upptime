@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 789,
-    "timeDay": 0,
-    "timeWeek": 575,
-    "timeMonth": 666,
+    "timeDay": 754,
+    "timeWeek": 601,
+    "timeMonth": 669,
     "timeYear": 728,
     "dailyMinutesDown": {
       "2026-02-13": 62,
@@ -90,10 +90,10 @@
     "slug": "onyx-stewarts-org-uk-smtp",
     "status": "down",
     "uptime": "99.62%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "86.49%",
-    "uptimeMonth": "88.64%",
-    "uptimeYear": "98.96%",
+    "uptimeDay": "93.74%",
+    "uptimeWeek": "85.60%",
+    "uptimeMonth": "88.44%",
+    "uptimeYear": "98.94%",
     "time": 106,
     "timeDay": 0,
     "timeWeek": 110,
@@ -112,7 +112,7 @@
       "2026-12-09": 410,
       "2026-12-14": 345,
       "2026-12-13": 513,
-      "2026-12-15": 0
+      "2026-12-15": 90
     }
   },
   {
@@ -194,8 +194,8 @@
     "status": "up",
     "uptime": "96.80%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "82.52%",
-    "uptimeMonth": "21.79%",
+    "uptimeWeek": "83.41%",
+    "uptimeMonth": "22.00%",
     "uptimeYear": "88.59%",
     "time": 49,
     "timeDay": 13,
