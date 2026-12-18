@@ -55,7 +55,7 @@
     "timeDay": 287,
     "timeWeek": 413,
     "timeMonth": 337,
-    "timeYear": 374,
+    "timeYear": 375,
     "dailyMinutesDown": {
       "2026-03-24": 318,
       "2026-03-27": 116,
@@ -88,16 +88,16 @@
     "url": "onyx.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "onyx-stewarts-org-uk-smtp",
-    "status": "down",
-    "uptime": "99.56%",
-    "uptimeDay": "75.31%",
-    "uptimeWeek": "78.79%",
-    "uptimeMonth": "88.75%",
-    "uptimeYear": "98.72%",
+    "status": "up",
+    "uptime": "99.53%",
+    "uptimeDay": "70.60%",
+    "uptimeWeek": "74.59%",
+    "uptimeMonth": "87.96%",
+    "uptimeYear": "98.64%",
     "time": 106,
-    "timeDay": 110,
-    "timeWeek": 105,
-    "timeMonth": 110,
+    "timeDay": 137,
+    "timeWeek": 108,
+    "timeMonth": 111,
     "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-12": 183,
@@ -114,7 +114,8 @@
       "2026-12-13": 513,
       "2026-12-16": 800,
       "2026-12-15": 455,
-      "2026-12-17": 25
+      "2026-12-17": 358,
+      "2026-12-18": 90
     }
   },
   {
@@ -198,7 +199,7 @@
     "uptime": "96.81%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "28.65%",
+    "uptimeMonth": "29.61%",
     "uptimeYear": "88.59%",
     "time": 49,
     "timeDay": 12,
