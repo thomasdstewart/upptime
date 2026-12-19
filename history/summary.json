@@ -12,8 +12,8 @@
     "uptimeYear": "99.98%",
     "time": 786,
     "timeDay": 596,
-    "timeWeek": 575,
-    "timeMonth": 658,
+    "timeWeek": 616,
+    "timeMonth": 651,
     "timeYear": 724,
     "dailyMinutesDown": {
       "2026-02-13": 62,
@@ -30,10 +30,10 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "uptimeYear": "100.00%",
     "time": 275,
     "timeDay": 235,
-    "timeWeek": 202,
+    "timeWeek": 209,
     "timeMonth": 209,
     "timeYear": 268,
     "dailyMinutesDown": {}
@@ -51,8 +51,8 @@
     "uptimeYear": "99.37%",
     "time": 446,
     "timeDay": 679,
-    "timeWeek": 363,
-    "timeMonth": 342,
+    "timeWeek": 382,
+    "timeMonth": 348,
     "timeYear": 375,
     "dailyMinutesDown": {
       "2026-03-24": 318,
@@ -75,7 +75,7 @@
     "time": 106,
     "timeDay": 110,
     "timeWeek": 111,
-    "timeMonth": 113,
+    "timeMonth": 112,
     "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-12": 183
@@ -86,16 +86,16 @@
     "url": "onyx.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "onyx-stewarts-org-uk-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.53%",
-    "uptimeDay": "97.94%",
-    "uptimeWeek": "74.30%",
+    "uptimeDay": "97.89%",
+    "uptimeWeek": "74.29%",
     "uptimeMonth": "88.23%",
     "uptimeYear": "98.63%",
     "time": 106,
     "timeDay": 114,
-    "timeWeek": 106,
-    "timeMonth": 109,
+    "timeWeek": 105,
+    "timeMonth": 110,
     "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-12": 183,
@@ -114,7 +114,7 @@
       "2026-12-15": 455,
       "2026-12-17": 358,
       "2026-12-18": 90,
-      "2026-12-19": 30
+      "2026-12-19": 31
     }
   },
   {
@@ -131,7 +131,7 @@
     "time": 106,
     "timeDay": 113,
     "timeWeek": 112,
-    "timeMonth": 113,
+    "timeMonth": 112,
     "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-12": 183,
@@ -152,7 +152,7 @@
     "time": 127,
     "timeDay": 136,
     "timeWeek": 135,
-    "timeMonth": 142,
+    "timeMonth": 141,
     "timeYear": 127,
     "dailyMinutesDown": {
       "2025-12-21": 16,
@@ -198,11 +198,11 @@
     "uptime": "96.81%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "33.17%",
+    "uptimeMonth": "35.44%",
     "uptimeYear": "88.59%",
     "time": 49,
     "timeDay": 55,
-    "timeWeek": 44,
+    "timeWeek": 43,
     "timeMonth": 48,
     "timeYear": 49,
     "dailyMinutesDown": {
