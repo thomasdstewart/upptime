@@ -12,9 +12,9 @@
     "uptimeYear": "99.98%",
     "time": 787,
     "timeDay": 522,
-    "timeWeek": 610,
-    "timeMonth": 662,
-    "timeYear": 724,
+    "timeWeek": 572,
+    "timeMonth": 660,
+    "timeYear": 725,
     "dailyMinutesDown": {
       "2026-02-13": 62,
       "2026-03-21": 40
@@ -33,12 +33,10 @@
     "uptimeYear": "99.99%",
     "time": 275,
     "timeDay": 293,
-    "timeWeek": 195,
-    "timeMonth": 213,
+    "timeWeek": 197,
+    "timeMonth": 208,
     "timeYear": 268,
-    "dailyMinutesDown": {
-      "2025-12-19": 27
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "retrobian.org.uk http",
@@ -53,8 +51,8 @@
     "uptimeYear": "99.37%",
     "time": 446,
     "timeDay": 86,
-    "timeWeek": 372,
-    "timeMonth": 329,
+    "timeWeek": 318,
+    "timeMonth": 331,
     "timeYear": 374,
     "dailyMinutesDown": {
       "2026-03-24": 318,
@@ -88,16 +86,16 @@
     "url": "onyx.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "onyx-stewarts-org-uk-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.53%",
-    "uptimeDay": "70.60%",
+    "uptimeDay": "99.30%",
     "uptimeWeek": "74.59%",
-    "uptimeMonth": "88.25%",
+    "uptimeMonth": "88.30%",
     "uptimeYear": "98.64%",
     "time": 106,
     "timeDay": 110,
-    "timeWeek": 106,
-    "timeMonth": 110,
+    "timeWeek": 105,
+    "timeMonth": 109,
     "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-12": 183,
@@ -115,7 +113,8 @@
       "2026-12-16": 800,
       "2026-12-15": 455,
       "2026-12-17": 358,
-      "2026-12-18": 90
+      "2026-12-18": 90,
+      "2026-12-19": 0
     }
   },
   {
@@ -132,7 +131,7 @@
     "time": 106,
     "timeDay": 89,
     "timeWeek": 112,
-    "timeMonth": 114,
+    "timeMonth": 113,
     "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-12": 183,
@@ -146,13 +145,13 @@
     "slug": "humite-stewarts-org-uk-ssh",
     "status": "up",
     "uptime": "99.74%",
-    "uptimeDay": "78.30%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "96.90%",
     "uptimeMonth": "98.22%",
     "uptimeYear": "99.51%",
     "time": 127,
-    "timeDay": 119,
-    "timeWeek": 134,
+    "timeDay": 111,
+    "timeWeek": 135,
     "timeMonth": 143,
     "timeYear": 127,
     "dailyMinutesDown": {
@@ -199,11 +198,11 @@
     "uptime": "96.81%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "29.90%",
+    "uptimeMonth": "32.88%",
     "uptimeYear": "88.59%",
     "time": 49,
     "timeDay": 70,
-    "timeWeek": 43,
+    "timeWeek": 42,
     "timeMonth": 47,
     "timeYear": 49,
     "dailyMinutesDown": {
