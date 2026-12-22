@@ -12,7 +12,7 @@
     "uptimeYear": "99.98%",
     "time": 785,
     "timeDay": 468,
-    "timeWeek": 671,
+    "timeWeek": 659,
     "timeMonth": 659,
     "timeYear": 723,
     "dailyMinutesDown": {
@@ -51,7 +51,7 @@
     "uptimeYear": "99.37%",
     "time": 447,
     "timeDay": 430,
-    "timeWeek": 486,
+    "timeWeek": 445,
     "timeMonth": 391,
     "timeYear": 376,
     "dailyMinutesDown": {
@@ -74,7 +74,7 @@
     "uptimeYear": "99.97%",
     "time": 106,
     "timeDay": 84,
-    "timeWeek": 113,
+    "timeWeek": 107,
     "timeMonth": 111,
     "timeYear": 106,
     "dailyMinutesDown": {
@@ -86,15 +86,15 @@
     "url": "onyx.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "onyx-stewarts-org-uk-smtp",
-    "status": "down",
-    "uptime": "99.51%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "77.77%",
-    "uptimeMonth": "87.08%",
-    "uptimeYear": "98.53%",
+    "status": "up",
+    "uptime": "99.47%",
+    "uptimeDay": "46.03%",
+    "uptimeWeek": "72.78%",
+    "uptimeMonth": "85.30%",
+    "uptimeYear": "98.39%",
     "time": 106,
-    "timeDay": 86,
-    "timeWeek": 101,
+    "timeDay": 82,
+    "timeWeek": 99,
     "timeMonth": 107,
     "timeYear": 106,
     "dailyMinutesDown": {
@@ -116,7 +116,7 @@
       "2026-12-18": 90,
       "2026-12-19": 265,
       "2026-12-20": 272,
-      "2026-12-22": 0
+      "2026-12-22": 777
     }
   },
   {
@@ -132,7 +132,7 @@
     "uptimeYear": "99.96%",
     "time": 106,
     "timeDay": 83,
-    "timeWeek": 114,
+    "timeWeek": 108,
     "timeMonth": 111,
     "timeYear": 106,
     "dailyMinutesDown": {
@@ -153,7 +153,7 @@
     "uptimeYear": "99.51%",
     "time": 127,
     "timeDay": 104,
-    "timeWeek": 137,
+    "timeWeek": 131,
     "timeMonth": 134,
     "timeYear": 127,
     "dailyMinutesDown": {
@@ -199,11 +199,11 @@
     "uptime": "96.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "43.65%",
+    "uptimeMonth": "45.43%",
     "uptimeYear": "88.59%",
     "time": 49,
     "timeDay": 69,
-    "timeWeek": 46,
+    "timeWeek": 51,
     "timeMonth": 49,
     "timeYear": 49,
     "dailyMinutesDown": {
