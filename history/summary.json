@@ -86,9 +86,9 @@
     "url": "onyx.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "onyx-stewarts-org-uk-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.51%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "77.77%",
     "uptimeMonth": "87.08%",
     "uptimeYear": "98.53%",
@@ -115,7 +115,8 @@
       "2026-12-17": 358,
       "2026-12-18": 90,
       "2026-12-19": 265,
-      "2026-12-20": 272
+      "2026-12-20": 272,
+      "2026-12-22": 0
     }
   },
   {
@@ -198,7 +199,7 @@
     "uptime": "96.82%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "43.26%",
+    "uptimeMonth": "43.65%",
     "uptimeYear": "88.59%",
     "time": 49,
     "timeDay": 69,
