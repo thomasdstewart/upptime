@@ -14,7 +14,7 @@
     "timeDay": 555,
     "timeWeek": 648,
     "timeMonth": 628,
-    "timeYear": 718,
+    "timeYear": 716,
     "dailyMinutesDown": {
       "2026-02-13": 62,
       "2026-03-21": 40
@@ -35,7 +35,7 @@
     "timeDay": 139,
     "timeWeek": 195,
     "timeMonth": 189,
-    "timeYear": 266,
+    "timeYear": 265,
     "dailyMinutesDown": {}
   },
   {
@@ -86,14 +86,14 @@
     "url": "onyx.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "onyx-stewarts-org-uk-smtp",
-    "status": "down",
-    "uptime": "99.27%",
-    "uptimeDay": "58.72%",
-    "uptimeWeek": "70.28%",
-    "uptimeMonth": "77.99%",
-    "uptimeYear": "97.68%",
+    "status": "up",
+    "uptime": "99.26%",
+    "uptimeDay": "44.76%",
+    "uptimeWeek": "67.62%",
+    "uptimeMonth": "77.38%",
+    "uptimeYear": "97.63%",
     "time": 106,
-    "timeDay": 92,
+    "timeDay": 97,
     "timeWeek": 101,
     "timeMonth": 105,
     "timeYear": 106,
@@ -123,7 +123,8 @@
       "2026-12-27": 448,
       "2026-12-28": 774,
       "2026-12-29": 874,
-      "2026-12-31": 595
+      "2026-12-31": 709,
+      "2027-01-01": 155
     }
   },
   {
@@ -141,7 +142,7 @@
     "timeDay": 77,
     "timeWeek": 107,
     "timeMonth": 107,
-    "timeYear": 107,
+    "timeYear": 106,
     "dailyMinutesDown": {
       "2026-01-12": 183,
       "2026-04-03": 35
@@ -152,9 +153,9 @@
     "url": "humite.stewarts.org.uk",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "humite-stewarts-org-uk-ssh",
-    "status": "up",
+    "status": "down",
     "uptime": "99.74%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.29%",
     "uptimeYear": "99.51%",
@@ -194,7 +195,8 @@
       "2026-10-21": 24,
       "2026-11-26": 42,
       "2026-11-25": 425,
-      "2026-12-17": 313
+      "2026-12-17": 313,
+      "2027-01-01": 0
     }
   },
   {
@@ -206,7 +208,7 @@
     "uptime": "96.84%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "71.88%",
+    "uptimeMonth": "72.50%",
     "uptimeYear": "88.59%",
     "time": 49,
     "timeDay": 64,
